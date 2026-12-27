@@ -1,0 +1,6 @@
+{
+  "name": "Reader",
+  "description": "Offline manga, webtoon, and local ZIP comic reader with parallel downloads, pattern lock privacy, smart download filters, and storage manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
